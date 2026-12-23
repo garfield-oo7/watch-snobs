@@ -10,7 +10,7 @@ Each opening photograph was cut into pieces, the hands were removed from the dia
 
 | Page | Photograph | Licence | Files |
 |---|---|---|---|
-| Tank | ["Cartier Tank" by Guy Sie](https://commons.wikimedia.org/wiki/File:Cartier_Tank.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | `photo/`, and `hello`, `open`, `dial` and `apart` in `stills/` |
+| Tank | ["Cartier Tank" by Guy Sie](https://commons.wikimedia.org/wiki/File:Cartier_Tank.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | `photo/`, and `hello`, `open`, `dial` and `apart` in `stills/tank/` |
 | Explorer | ["Rolex Oyster Perpetual Explorer Ref. 114270 Cal. 3130" by Max3351](https://commons.wikimedia.org/wiki/File:Rolex-Oyster-Perpetual-Explorer-Ref.-114270-Cal.-3130.png) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | `photo/explorer/`, and the same four in `stills/explorer/` |
 | Datejust | ["Rolex Datejust 126234" by ajay_suresh](https://commons.wikimedia.org/wiki/File:Rolex_Datejust_126234.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | `photo/datejust/`, and the same four in `stills/datejust/` |
 | GMT-Master II | ["Rolex GMT Master II (4657617812)" by Håkan Dahlström](https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_(4657617812).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | `photo/gmt/`, and the same four in `stills/gmt/` |
